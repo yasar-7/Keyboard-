@@ -1,0 +1,6 @@
+{
+  "name": "SONIC Keyboard",
+  "description": "High-speed adaptive Android keyboard with Ultra Lightweight gaming mode, Liquid Glass themes, Tanglish & English prediction, Incognito privacy, clipboard manager, GIFs, emoji, and stickers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

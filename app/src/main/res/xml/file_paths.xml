@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="sonic_rich_media" path="rich_media/" />
+    <files-path name="sonic_exports" path="exports/" />
+</paths>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SONIC Keyboard</string>
+    <string name="ime_service_name">SONIC Keyboard</string>
+    <string name="subtype_en_tanglish">English &amp; Tanglish (SONIC)</string>
+    <string name="subtype_en_us">English (US)</string>
+    <string name="subtype_ta_in">Tamil (தமிழ்)</string>
+</resources>
